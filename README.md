@@ -61,7 +61,7 @@ The shaders compile once, in the background from the title screen on, which take
 
 ## Download
 
-Get it on Modrinth: https://modrinth.com/mod/lumenspheric
+Not out yet: LumenSpheric will be released on CurseForge, and the link will be here.
 
 ## Reporting issues
 
