@@ -45,9 +45,9 @@
 
 ## Requirements
 
-- Minecraft **26.3**, **Fabric Loader** 0.19.5+, **Fabric API**, **Java 25**
+- Minecraft **26.4 or 26.4.1**, **Fabric Loader** 0.20.1+, **Fabric API**, **Java 25**
 - **Windows 10/11 or Linux** (x86-64); macOS has no Vulkan ray tracing
-- A GPU with **hardware ray tracing**: NVIDIA RTX 20 series or newer, AMD Radeon RX 6000 or newer, or Intel Arc. Without it the mod runs with unshadowed lighting.
+- A GPU with **hardware ray tracing**: NVIDIA RTX 20 series or newer, AMD Radeon RX 6000 or newer, or Intel Arc. Without it the mod still runs, with shadow maps and screen-space light and reflections instead.
 - Graphics API set to **Default** or **Prefer Vulkan** (LumenSpheric makes Default try Vulkan first)
 
 ## First launch
@@ -66,9 +66,10 @@ Not out yet: LumenSpheric will be released on CurseForge, and the link will be h
 ## Reporting issues
 
 Open an issue here with:
-- your GPU and driver version, and Windows or Linux;
-- what you saw (a screenshot helps) and where;
-- `logs/latest.log` from your game folder, and any `hs_err_pid*.log` if the game crashed.
+- what you saw (a screenshot helps), where, and what you did just before;
+- a bug report zip: in game, open **LumenSpheric Settings** (from the pause menu), scroll down to **Help** and press **Create Bug Report**. **Open Bug Report Folder** shows you the file. It holds your GPU and driver, settings, mods, logs and the latest crash. Your player name, computer user name and IP addresses are taken out, but have a look through it before you post it.
+
+If the game won't start, attach these from your game folder instead: `logs/latest.log`, the newest file in `crash-reports`, and any `hs_err_pid*.log`. Say which GPU and driver version you have, and whether you're on Windows or Linux. These files aren't cleaned, so check them for private details first.
 
 ## Licence
 
