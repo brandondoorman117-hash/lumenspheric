@@ -2,68 +2,55 @@
 
 # LumenSpheric
 
-**A ray-traced atmospheric overhaul for Minecraft.** Real-time ray-traced light, living weather, wind, wildlife and soundscapes, built on Minecraft's own Vulkan renderer. No Iris, no shader pack.
+A ray tracing and atmospheric mod with distant terrain for Minecraft, built on Vulkan. You don't need Iris or a shader pack.
 
-> **Beta.** Tested so far on an NVIDIA RTX 3080 (Linux, and Windows under Wine). Reports from other GPUs, especially AMD, Intel and Windows with NVIDIA, are very welcome.
+Ray tracing can be turned off, and a regular shader takes its place. Cards without ray tracing use that one.
 
-## Light
+**This is a beta.** It has only been tested on an RTX 3080, on Linux and on Windows through Wine. It hasn't been tried on an AMD or Intel card, or on a real Windows PC. If you have one of those, please report how it runs, even if it runs fine.
 
-- Ray-traced sun, moon and block-light shadows; stained glass and clear ice cast coloured light
-- Global illumination, with optional multi-bounce **Path Tracing**
-- Reflections on water, ice, metals and polished blocks, driven by each material's roughness
-- Subsurface glow in backlit leaves, snow, slime, honey and wax
-- Materials for vanilla's own textures: metals, gems, ores, wet stone and more
+## What's in it
 
-## Sky and air
+- **Distant terrain.** You see 512 chunks out by default, and it goes up to 2048. In singleplayer, land you haven't visited is made from the world seed without touching your save. On a server you see the places you've already been, or all of it if you know the seed (`/lumenspheric seed`). It's off by default in the Nether and the End so it doesn't give away fortresses and end cities.
+- **Path tracing.** Light bounces up to 4 times. It's off by default because it's heavy.
+- **Clouds.** Flying through them leaves a hole that closes after about 15 seconds. There is a setting for blocky, vanilla style clouds.
+- **Weather.** Deserts get sandstorms and cold biomes get blizzards. Snow builds up on the ground while it falls, and puddles take a while to dry. There can be a rainbow after rain, and northern lights on cold, clear nights.
+- **Footprints.** You and mobs leave prints in snow and sand, and they slowly fill back in.
+- **Caves.** Lush, dripstone and ice caves each have their own look. Amethyst rings when you walk near it, and the echo depends on how big the cave is.
+- **The deep dark.** When a sculk sensor picks up a noise, a glow runs through the sculk to the sensor, then on to the shrieker if it wakes one. If you made the noise, the sculk's heartbeat gets loud and fast for about 20 seconds.
+- **The Nether.** Each biome has its own haze. Soul sand glows blue where you step.
+- **The End.** The sky moves, and there are silent flashes far down in the void.
+- **Sound.** Wind, rain, waves, birds, owls and caves use real recordings. Rain sounds different on leaves, roofs, glass and metal.
 
-- Volumetric clouds that drift, build into storms and part as you fly through them
-- Fog, mist and light shafts; aurora on cold nights; rainbows after rain; shooting stars
-- A sky that reflects in water and on glass
+Every effect has its own switch in Video Settings → LumenSpheric Settings. The Shaders switch at the top turns off all the visual ones at once.
 
-## Weather and nature
+## Frame rate
 
-- Rain, storms, snow, blizzards and sandstorms by biome, with puddles, wet surfaces, snow cover, frost and footprints
-- Wind that sways plants, leaves and lanterns, and carries spindrift and seed fluff
-- Falling leaves and petals, fireflies, butterflies, dust in the light, smoke and mist
+- Turning ray tracing off helps the most. There are also presets from Low to Dream.
+- DLSS and FSR 3.1 upscaling are included, and DLSS Ray Reconstruction for RTX cards.
+- Frame generation is off by default. The DLSS one needs an RTX 40 series card or newer, and hasn't been tested on one yet. FSR 3.1 is there for other cards.
 
-## Sound
+## What you need
 
-- Real recorded ambience that crossfades with the weather and the place: wind, rain on leaves, roofs and glass, surf, streams, caves
-- Birds, owls and crickets around you, and thunder delayed by distance
+- Minecraft **26.4 or 26.4.1**
+- **Fabric Loader** 0.20.1 or newer, **Fabric API** and **Java 25**
+- **Windows 10/11 or Linux**, 64-bit. macOS isn't supported.
+- For ray tracing: NVIDIA RTX 20 series or newer, AMD RX 6000 or newer, or Intel Arc
+- Graphics API set to **Default** or **Prefer Vulkan**
 
-## The Nether and the End
+## The first launch is slow
 
-- A Nether glow and haze tinted by biome, embers and ash, heat shimmer over lava
-- A haze of its own for the End
-- In the deep dark, fog from floor to roof that thickens when a warden is near
-
-## Performance
-
-- **NVIDIA DLSS**: Super Resolution, Ray Reconstruction, and Frame Generation on RTX 40 series and newer
-- **AMD FSR 3.1**: upscaling and Frame Generation on any GPU
-- Quality presets from Low to Dream, and **every effect has its own switch** (Video Settings → LumenSpheric Settings)
-
-## Requirements
-
-- Minecraft **26.4 or 26.4.1**, **Fabric Loader** 0.20.1+, **Fabric API**, **Java 25**
-- **Windows 10/11 or Linux** (x86-64); macOS has no Vulkan ray tracing
-- A GPU with **hardware ray tracing**: NVIDIA RTX 20 series or newer, AMD Radeon RX 6000 or newer, or Intel Arc. Without it the mod still runs, with shadow maps and screen-space light and reflections instead.
-- Graphics API set to **Default** or **Prefer Vulkan** (LumenSpheric makes Default try Vulkan first)
-
-## First launch
-
-The shaders compile once, in the background from the title screen on, which takes **2–6 minutes**. If a world opens before they're done, its loading screen says **Preparing Shaders**. After that they're cached and load in about a second.
+The shaders have to compile once. It starts at the title screen and took 2 to 7 minutes in testing. If you open a world before it's done, the loading screen says **Preparing Shaders**. After that it takes about a second.
 
 ## Known issues
 
-- Not compatible with other rendering mods such as Sodium or Iris.
-- Only tested on one NVIDIA GPU so far.
+- Doesn't work with other rendering mods such as Sodium or Iris.
+- Thick storm clouds can show faint stripes on their dark side.
 
 ## Download
 
 Not out yet: LumenSpheric will be released on CurseForge, and the link will be here.
 
-## Reporting issues
+## Found a bug?
 
 Open an issue here with:
 - what you saw (a screenshot helps), where, and what you did just before;
@@ -73,6 +60,6 @@ If the game won't start, attach these from your game folder instead: `logs/lates
 
 ## Licence
 
-© 2026 ClassyKM, all rights reserved; see [LICENSE](LICENSE). Free to use, and free to include unmodified in modpacks on any platform. Please don't re-upload modified versions. The source code is not public. NVIDIA DLSS and AMD FidelityFX FSR are included under their own licences.
+© 2026 ClassyKM, all rights reserved; see [LICENSE](LICENSE). Free to use, and you can put it in any modpack as long as it's unmodified. Please don't re-upload modified versions. The source code is not public. NVIDIA DLSS and AMD FidelityFX FSR are included under their own licences.
 
-*NVIDIA, DLSS and GeForce RTX are trademarks of NVIDIA Corporation. AMD and FidelityFX are trademarks of Advanced Micro Devices, Inc. Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.*
+*NVIDIA, DLSS and GeForce RTX are trademarks of NVIDIA Corporation. AMD and FidelityFX are trademarks of Advanced Micro Devices, Inc. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*
