@@ -13,13 +13,16 @@ Ray tracing can be turned off, and a regular shader takes its place. Cards witho
 - **Distant terrain.** You see 512 chunks out by default, and it goes up to 2048. In singleplayer, land you haven't visited is made from the world seed without touching your save. On a server you see the places you've already been, or all of it if you know the seed (`/lumenspheric seed`). It's off by default in the Nether and the End so it doesn't give away fortresses and end cities.
 - **Path tracing.** Light bounces up to 4 times. It's off by default because it's heavy.
 - **Clouds.** Flying through them leaves a hole that closes after about 15 seconds. There is a setting for blocky, vanilla style clouds.
-- **Weather.** Deserts get sandstorms and cold biomes get blizzards. Snow builds up on the ground while it falls, and puddles take a while to dry. There can be a rainbow after rain, and northern lights on cold, clear nights.
-- **Footprints.** You and mobs leave prints in snow and sand, and they slowly fill back in.
+- **Weather.** Deserts get sandstorms and cold biomes get blizzards. Storm clouds flash from inside. In singleplayer, you can see a storm building before the rain starts. In heavy rain, water drips off roofs and runs down walls. Snow builds up on the ground and on trees, and strong wind shakes it off the branches. There can be a rainbow after rain.
+- **Night sky.** Cold, clear nights can have northern lights. In cold places, thin blue clouds sometimes glow after sunset. Now and then there's a meteor shower or a lunar eclipse.
+- **Explosions and fireworks.** A blast flattens the grass around it for a moment and leaves dust hanging in the air. Fireworks light up the clouds and leave smoke that drifts with the wind.
+- **Sulfur springs.** Steam hangs over the water. In singleplayer, you hear a rumble a few seconds before a geyser erupts.
+- **Footprints.** You and mobs leave prints in snow and sand, and they slowly fill back in. Wet feet leave marks on stone and wood until they dry.
 - **Caves.** Lush, dripstone and ice caves each have their own look. Amethyst rings when you walk near it, and the echo depends on how big the cave is.
 - **The deep dark.** When a sculk sensor picks up a noise, a glow runs through the sculk to the sensor, then on to the shrieker if it wakes one. If you made the noise, the sculk's heartbeat gets loud and fast for about 20 seconds.
 - **The Nether.** Each biome has its own haze. Soul sand glows blue where you step.
 - **The End.** The sky moves, and there are silent flashes far down in the void.
-- **Sound.** Wind, rain, waves, birds, owls and caves use real recordings. Rain sounds different on leaves, roofs, glass and metal.
+- **Sound.** Wind, rain, waves, birds, owls and caves use real recordings. Rain sounds different on leaves, roofs, glass and metal. Sounds behind a wall are dull until you open a door or come round the corner.
 
 Every effect has its own switch in Video Settings → LumenSpheric Settings. The Shaders switch at the top turns off all the visual ones at once.
 
