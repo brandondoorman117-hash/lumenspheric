@@ -47,11 +47,10 @@ The shaders have to compile once. It starts at the title screen and took 2 to 7 
 ## Known issues
 
 - Doesn't work with other rendering mods such as Sodium or Iris.
-- Thick storm clouds can show faint stripes on their dark side.
 
 ## Download
 
-Not out yet: LumenSpheric will be released on CurseForge, and the link will be here.
+Get it on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lumenspheric). What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Found a bug?
 
