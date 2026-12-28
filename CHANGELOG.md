@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.1.0-beta.4 (2026-12-28)
+
+**Changed**
+
+- Vanilla Style Clouds now replace all the realistic clouds. You get one flat layer of blocky clouds, without the thin high streaks, the smooth clouds on peaks or the glowing night clouds. Rain and storms still change them.
+
 ## 0.1.0-beta.3 (2026-12-28)
 
 **Fixed**
