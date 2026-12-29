@@ -1,5 +1,28 @@
 # Release notes
 
+## 0.1.0-beta.6 (2026-12-28)
+
+**Fixed**
+
+- The Warden's heart, mouth and claws no longer turn into black patches in the fog of the Deep Dark. This happened with ray tracing on or off.
+- Breezes, slimes and other see-through mobs and items no longer look like dark shapes in fog. Glowing eyes, like a spider's, sit in the fog too.
+
+## 0.1.0-beta.5 (2026-12-28)
+
+**New**
+
+- Mobs, players, chests and dropped items now show in ray traced reflections, even the ones behind you. Light that bounces off them picks up their color.
+- In first person you cast a shadow and can see yourself in water.
+- Frame generation goes up to 6x. Auto picks the number that fits your screen's refresh rate. With FSR 3.1 it isn't limited to one brand of card. The DLSS one needs an RTX 50 series card to go past 2x.
+- HDR output, in Upscaling & Display. It needs a screen and system with HDR turned on. I could only check it on a normal screen, so please report how it looks on yours.
+- Resource packs made for Bedrock's ray tracing work. Put the .mcpack file in your resourcepacks folder and turn it on like any other pack. Only its block textures are used.
+
+**Changed**
+
+- Generated frames are spaced more evenly, so 2x looks smoother.
+
+The first launch after updating is slow because the shaders have to compile again. Your settings are kept.
+
 ## 0.1.0-beta.4 (2026-12-28)
 
 **Changed**

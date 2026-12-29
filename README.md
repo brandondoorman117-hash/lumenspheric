@@ -23,6 +23,8 @@ Ray tracing can be turned off, and a regular shader takes its place. Cards witho
 - **The Nether.** Each biome has its own haze. Soul sand glows blue where you step.
 - **The End.** The sky moves, and there are silent flashes far down in the void.
 - **Sound.** Wind, rain, waves, birds, owls and caves use real recordings. Rain sounds different on leaves, roofs, glass and metal. Sounds behind a wall are dull until you open a door or come round the corner.
+- **Resource packs.** labPBR packs work, and so do Bedrock's ray tracing packs (.mcpack).
+- **HDR.** For screens that have it. It hasn't been tried on one yet.
 
 Every effect has its own switch in Video Settings → LumenSpheric Settings. The Shaders switch at the top turns off all the visual ones at once.
 
@@ -30,7 +32,7 @@ Every effect has its own switch in Video Settings → LumenSpheric Settings. The
 
 - Turning ray tracing off helps the most. There are also presets from Low to Dream.
 - DLSS and FSR 3.1 upscaling are included, and DLSS Ray Reconstruction for RTX cards.
-- Frame generation is off by default. The DLSS one needs an RTX 40 series card or newer, and hasn't been tested on one yet. FSR 3.1 is there for other cards.
+- Frame generation is off by default. It goes from 2x to 6x, and Auto fits it to your screen. FSR 3.1 does that on other cards too. The DLSS one needs an RTX 40 series card, or a 50 series one to go past 2x, and hasn't been tested on either yet.
 
 ## What you need
 
